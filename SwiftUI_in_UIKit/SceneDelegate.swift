@@ -6,7 +6,7 @@
 //
 
 import UIKit
-import SwiftUI
+import SwiftUI //Must use to have SwiftUI Views in UIKit
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
@@ -18,7 +18,10 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         // If using a storyboard, the `window` property will automatically be initialized and attached to the scene.
         // This delegate does not imply the connecting scene or session are new (see `application:configurationForConnectingSceneSession` instead).
         guard let _ = (scene as? UIWindowScene) else { return }
-        window?.rootViewController = UIHostingController(rootView: ContentView())
+       // window?.rootViewController = UIHostingController(rootView: ContentView() //SwiftUI in UIKit
+            //.environmentObject(<#T##object: ObservableObject##ObservableObject#>) //we can pass environmet objects here
+            //.environment(<#T##keyPath: WritableKeyPath<EnvironmentValues, V>##WritableKeyPath<EnvironmentValues, V>#>, <#T##value: V##V#>) //or ve can pass values
+        //)
     }
 
     func sceneDidDisconnect(_ scene: UIScene) {
